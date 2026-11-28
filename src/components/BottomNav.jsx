@@ -35,8 +35,8 @@ const NAV_ITEMS = [
 
 const BottomNav = ({ activeScreen, onNavigate }) => {
   return (
-    <nav className="fixed bottom-0 left-0 right-0 z-50 max-w-md mx-auto">
-      <div className="glass-card border-t border-white/10 bg-slate-900/95 backdrop-blur-xl">
+    <nav className="fixed bottom-1 left-1 right-1 z-20 max-w-md mx-auto">
+      <div className="glass-card border-t border-white/20 bg-slate-700/85 backdrop-blur-xl">
         <div className="flex items-center justify-around px-2 py-2 pb-safe">
           {NAV_ITEMS.map((item) => {
             const isActive = activeScreen === item.id;
