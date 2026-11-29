@@ -44,14 +44,14 @@ const BottomNav = ({ activeScreen, onNavigate }) => {
               <button
                 key={item.id}
                 onClick={() => onNavigate(item.id)}
-                className={`flex flex-col items-center justify-center px-6 py-2 rounded-2xl transition-all duration-300 min-w-20 ${
+                className={`flex flex-col items-center justify-center px-3 py-4 rounded-xl transition-all duration-200 min-w-10 ${
                   isActive
                     ? 'text-sky-400 bg-sky-400/10'
                     : 'text-slate-500 hover:text-slate-300 hover:bg-white/5'
                 }`}
                 aria-label={item.label}
               >
-                <div className={`transition-transform duration-300 ${isActive ? 'scale-110' : 'scale-100'}`}>
+                <div className={`transition-transform duration-100 ${isActive ? 'scale-210' : 'scale-200'}`}>
                   {item.icon(isActive)}
                 </div>
                 <span className={`text-xs mt-1 font-medium transition-all duration-300 ${
