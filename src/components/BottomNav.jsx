@@ -51,10 +51,10 @@ const BottomNav = ({ activeScreen, onNavigate }) => {
                 }`}
                 aria-label={item.label}
               >
-                <div className={`transition-transform duration-100 ${isActive ? 'scale-210' : 'scale-200'}`}>
+                <div className={`transition-transform duration-200 ${isActive ? 'scale-110' : 'scale-100'}`}>
                   {item.icon(isActive)}
                 </div>
-                <span className={`text-xs mt-1 font-medium transition-all duration-300 ${
+                <span className={`text-sm mt-2 font-medium transition-all duration-100 ${
                   isActive ? 'text-sky-400' : 'text-slate-500'
                 }`}>
                   {item.label}
