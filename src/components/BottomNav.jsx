@@ -55,12 +55,12 @@ const BottomNav = ({ activeScreen, onNavigate }) => {
                   {item.icon(isActive)}
                 </div>
                 <span className={`text-sm mt-2 font-medium transition-all duration-100 ${
-                  isActive ? 'text-sky-400' : 'text-slate-500'
+                  isActive ? 'text-sky-200' : 'text-slate-300'
                 }`}>
                   {item.label}
                 </span>
                 {isActive && (
-                  <div className="absolute bottom-0 w-8 h-0.5 bg-sky-400 rounded-full" />
+                  <div className="absolute bottom-0 w-5 h-0.3 bg-sky-200 rounded-full" />
                 )}
               </button>
             );
